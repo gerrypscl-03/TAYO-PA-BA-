@@ -1,0 +1,8 @@
+path: C:\Machine Learning IDS\data\local_ph
+train: train/images
+val: valid/images
+test: test/images
+names:
+  0: Standing_Pole
+  1: Broken_Pole
+  2: Spaghetti_Wires

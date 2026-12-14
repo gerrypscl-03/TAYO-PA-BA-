@@ -1,0 +1,14 @@
+﻿yolo_env/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+runs/
+*.pt
+*.onnx
+*.mp4
+*.avi
+*.zip
+outputs/risk_vis*/
+outputs/rater_packet/images/

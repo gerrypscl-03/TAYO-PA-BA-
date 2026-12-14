@@ -1,0 +1,19 @@
+# FROZEN PIPELINE PARAMETERS (validated on local_ph/valid, Dec 9, 2026)
+# Do not modify before or after the Dec 11 test run.
+# Single source of truth for Stage 1 settings; risk.py reads this file.
+
+stage1a_detection:
+  weights: runs/detect/armC/weights/best.pt
+  imgsz: 640
+  class_conf:
+    Standing_Pole: 0.35
+    Broken_Pole: 0.25
+    Spaghetti_Wires: 0.18
+
+stage1b_segmentation_tilt:
+  weights: runs/segment/seg/weights/best.pt
+  conf: 0.15
+  fit_frac: 0.65
+  min_cover: 0.50
+  valid_mae_deg: 1.4          # 22/30 matched poles, median 1.0, 95% within 8 deg
+  valid_detection_rate: 0.733

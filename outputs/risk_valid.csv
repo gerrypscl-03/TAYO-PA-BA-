@@ -1,0 +1,51 @@
+file,pole_idx,cls,conf,borderline,x1,y1,x2,y2,has_mask,tilt_deg,wire_load,tier,reasons
+1286034851813098.jpg,0,Standing_Pole,0.661,0,496,67,640,503,1,5.89,0.0,Moderate,tilt 5.9 deg >= 5
+1427382581012257.jpg,0,Standing_Pole,0.536,0,481,0,577,409,0,,0.0,Safe,"no outline, tilt not measured"
+5_5-Rainforest_000180.jpg,0,Standing_Pole,0.364,0,672,83,720,322,0,,0.0,Safe,"no outline, tilt not measured"
+5_5-Rainforest_003060.jpg,0,Standing_Pole,0.707,0,9,0,109,239,1,10.89,0.0,Critical,tilt 10.9 deg >= 10
+5_5-Rainforest_003060.jpg,1,Standing_Pole,0.466,0,685,136,739,383,0,,0.59,Critical,"wire load 59% >= 35%; no outline, tilt not measured"
+8-Sagad_000360.jpg,0,Standing_Pole,0.701,0,735,128,834,364,1,0.56,0.0,Safe,no factor above threshold
+8-Sagad_000720.jpg,0,Standing_Pole,0.718,0,626,0,792,445,1,-5.87,0.0,Moderate,tilt 5.9 deg >= 5
+8-Sagad_000720.jpg,1,Standing_Pole,0.422,0,497,114,589,401,0,,0.0,Safe,"no outline, tilt not measured"
+8-Sagad_001440.jpg,0,Standing_Pole,0.488,0,601,174,700,445,1,-4.65,0.0,Safe,no factor above threshold
+8-Sagad_001800.jpg,0,Standing_Pole,0.796,0,559,0,730,439,1,-12.12,0.0,Critical,tilt 12.1 deg >= 10
+8-Sagad_002160.jpg,0,Standing_Pole,0.326,1,439,26,525,440,1,-5.21,0.0,Moderate,tilt 5.2 deg >= 5
+8-Sagad_003060.jpg,0,Standing_Pole,0.564,0,777,0,869,423,1,-5.74,0.146,Moderate,tilt 5.7 deg >= 5
+8-Sagad_003060.jpg,1,Standing_Pole,0.267,1,699,163,754,289,0,,0.18,Moderate,"wire load 18% >= 15%; no outline, tilt not measured"
+8-Sagad_003420.jpg,0,Standing_Pole,0.379,0,619,108,735,454,0,,0.0,Safe,"no outline, tilt not measured"
+8-Sagad_003780.jpg,0,Standing_Pole,0.56,0,403,127,523,480,1,-4.39,0.015,Safe,no factor above threshold
+8-Sagad_004140.jpg,0,Standing_Pole,0.508,0,303,52,386,326,1,-3.29,0.0,Safe,no factor above threshold
+8-Sagad_004500.jpg,0,Standing_Pole,0.448,0,650,175,745,450,1,-5.19,0.0,Moderate,tilt 5.2 deg >= 5
+8-Sagad_005400.jpg,0,Standing_Pole,0.457,0,899,62,951,331,1,-5.19,0.0,Moderate,tilt 5.2 deg >= 5
+8-Sagad_006480.jpg,0,Standing_Pole,0.42,0,818,92,891,190,0,,0.0,Safe,"no outline, tilt not measured"
+8-Sagad_006840.jpg,0,Standing_Pole,0.623,0,755,87,878,392,1,-4.45,0.0,Safe,no factor above threshold
+8-Sagad_007380.jpg,0,Standing_Pole,0.701,0,705,25,844,382,1,-10.6,0.0,Critical,tilt 10.6 deg >= 10
+8-Sagad_007380.jpg,1,Standing_Pole,0.437,0,722,217,797,371,0,,0.0,Safe,"no outline, tilt not measured"
+8-Sagad_007740.jpg,0,Standing_Pole,0.705,0,640,85,733,340,1,-7.02,0.295,Moderate,tilt 7.0 deg >= 5; wire load 30% >= 15%
+8-Sagad_008100.jpg,0,Standing_Pole,0.718,0,696,0,864,481,1,-5.43,0.0,Moderate,tilt 5.4 deg >= 5
+8-Sagad_008640.jpg,0,Standing_Pole,0.661,0,808,121,899,379,1,-0.7,0.0,Safe,no factor above threshold
+8-Sagad_009540.jpg,0,Standing_Pole,0.705,0,801,60,895,299,1,-2.19,0.0,Safe,no factor above threshold
+8-Sagad_009900.jpg,0,Standing_Pole,0.252,1,749,1,841,366,1,-33.59,0.0,Critical,tilt 33.6 deg >= 10
+8-Sagad_010440.jpg,0,Standing_Pole,0.712,0,746,172,823,333,1,-7.99,0.225,Moderate,tilt 8.0 deg >= 5; wire load 22% >= 15%
+8-Sagad_010440.jpg,1,Standing_Pole,0.584,0,794,4,908,336,1,-5.97,0.008,Moderate,tilt 6.0 deg >= 5
+8-Sagad_011880.jpg,0,Standing_Pole,0.645,0,707,5,801,236,1,-6.51,0.0,Moderate,tilt 6.5 deg >= 5
+8-Sagad_012420.jpg,0,Standing_Pole,0.722,0,695,49,823,509,1,-5.04,0.0,Moderate,tilt 5.0 deg >= 5
+8-Sagad_013140.jpg,0,Standing_Pole,0.623,0,656,37,789,419,0,,0.0,Safe,"no outline, tilt not measured"
+8-Sagad_014040.jpg,0,Standing_Pole,0.521,0,666,29,792,413,1,-2.94,0.0,Safe,no factor above threshold
+8-Sagad_014400.jpg,0,Standing_Pole,0.564,0,698,11,853,369,1,-5.98,0.0,Moderate,tilt 6.0 deg >= 5
+8-Sagad_014400.jpg,1,Standing_Pole,0.35,0,691,195,749,352,0,,0.0,Safe,"no outline, tilt not measured"
+8-Sagad_014760.jpg,0,Standing_Pole,0.681,0,619,220,686,444,1,-3.46,0.0,Safe,no factor above threshold
+8-Sagad_015480.jpg,0,Standing_Pole,0.662,0,627,169,702,377,1,-7.18,0.0,Moderate,tilt 7.2 deg >= 5
+8-Sagad_016020.jpg,0,Standing_Pole,0.603,0,563,106,662,388,1,7.65,0.0,Moderate,tilt 7.7 deg >= 5
+8-Sagad_016380.jpg,0,Standing_Pole,0.545,0,689,83,793,413,1,-6.45,0.0,Moderate,tilt 6.5 deg >= 5
+8-Sagad_016740.jpg,0,Standing_Pole,0.651,0,652,204,741,449,1,-5.44,0.0,Moderate,tilt 5.4 deg >= 5
+8-Sagad_017280.jpg,0,Standing_Pole,0.517,0,603,21,755,394,1,-5.71,0.0,Moderate,tilt 5.7 deg >= 5
+8-Sagad_017280.jpg,1,Standing_Pole,0.383,0,608,215,643,258,0,,0.0,Safe,"no outline, tilt not measured"
+8-Sagad_018000.jpg,0,Standing_Pole,0.676,0,822,2,960,520,0,,0.0,Safe,"no outline, tilt not measured"
+8-Sagad_018000.jpg,1,Standing_Pole,0.581,0,647,181,699,228,0,,0.0,Safe,"no outline, tilt not measured"
+8-Sagad_018000.jpg,2,Standing_Pole,0.374,0,442,2,523,535,1,0.03,0.0,Safe,no factor above threshold
+8-Sagad_018000.jpg,3,Standing_Pole,0.368,0,74,0,138,216,1,9.82,0.0,Moderate,tilt 9.8 deg >= 5
+8-Sagad_018360.jpg,0,Standing_Pole,0.561,0,721,54,804,377,1,-3.13,0.0,Safe,no factor above threshold
+8-Sagad_018720.jpg,0,Standing_Pole,0.648,0,813,51,918,329,1,-1.44,0.0,Safe,no factor above threshold
+8-Sagad_019080.jpg,0,Standing_Pole,0.4,0,807,3,895,553,1,-5.67,0.0,Moderate,tilt 5.7 deg >= 5
+831791264400691.jpg,0,Standing_Pole,0.665,0,514,157,637,501,1,2.75,0.0,Safe,no factor above threshold

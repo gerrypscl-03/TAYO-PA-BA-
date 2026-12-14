@@ -1,0 +1,9 @@
+path: C:\Machine Learning IDS\data\label_work
+train:
+- train_seed/images
+- negatives/images
+val: train_seed/images
+names:
+  0: Standing_Pole
+  1: Broken_Pole
+  2: Spaghetti_Wires

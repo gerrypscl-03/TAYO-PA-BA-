@@ -1,0 +1,34 @@
+# risk_rules.yaml (protocol-v2) - rule-based pole risk scoring (read by risk.py and the Streamlit app)
+# Stage 1 settings (weights, class_conf, seg conf, fit_frac, min_cover) come from locked_params.yaml.
+# Protocol Section 7 single permitted threshold revision (justified by v1 disagreement breakdown on valid):
+# - tilt.moderate_deg raised 5.0 -> 10.0 (100% of poles in the 5.0-9.8 deg perspective-convergence band were rated Safe by human consensus)
+# - tilt.critical_deg raised 10.0 -> 15.0 (separates true structural lean from wide-angle image-edge foreshortening)
+# - wire_load thresholds (0.15 / 0.35) kept unchanged (caused only 1/24 standalone disagreements in v1)
+
+locked_params: configs/locked_params.yaml
+
+classes:                      # matched by name, never by index
+  pole: Standing_Pole
+  broken: Broken_Pole
+  wires: Spaghetti_Wires
+
+detector:
+  borderline_pole_conf: 0.25  # poles in [0.25, 0.35) kept only if a wire box is nearby (lamp-post filter)
+  near_wire_pad_frac: 0.5     # widen the pole box by this x its width when looking for wires
+
+seg:
+  match_iou: 0.3              # min IoU between detector box and seg mask box to take the mask
+
+tilt:
+  enabled: true               # valid gate passed (MAE 1.4 deg; test MAE 2.1 deg).
+  moderate_deg: 10.0          # revised in protocol-v2 (was 5.0) to account for 2D perspective convergence
+  critical_deg: 15.0          # revised in protocol-v2 (was 10.0)
+
+wire_load:                    # share of the pole's upper zone covered by seg wire masks
+  upper_frac: 0.4             # top 40% of the pole box
+  zone_pad_frac: 0.5          # widen the zone by this x pole width on each side
+  moderate: 0.15
+  critical: 0.35
+
+combine:
+  escalate_two_moderate: false  # true = two Moderate factors make Critical

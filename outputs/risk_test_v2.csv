@@ -1,0 +1,21 @@
+file,pole_idx,cls,conf,borderline,x1,y1,x2,y2,has_mask,tilt_deg,wire_load,tier,reasons
+2895760317419650.jpg,0,Standing_Pole,0.672,0,537,147,780,796,1,8.43,0.0,Safe,no factor above threshold
+5-CRaymundo_000000.jpg,0,Standing_Pole,0.488,0,172,4,247,294,0,,0.0,Safe,"no outline, tilt not measured"
+5-CRaymundo_000180.jpg,0,Standing_Pole,0.488,0,813,0,890,449,1,4.29,0.0,Safe,no factor above threshold
+5-CRaymundo_000720.jpg,0,Standing_Pole,0.428,0,354,235,400,481,1,-1.91,0.0,Safe,no factor above threshold
+5-CRaymundo_001260.jpg,0,Standing_Pole,0.644,0,659,208,736,466,0,,0.0,Safe,"no outline, tilt not measured"
+5-CRaymundo_001620.jpg,0,Standing_Pole,0.48,0,713,144,779,477,1,-4.24,0.043,Safe,no factor above threshold
+5-CRaymundo_001620.jpg,1,Standing_Pole,0.47,0,851,4,940,507,1,-1.82,0.227,Moderate,wire load 23% >= 15%
+5-CRaymundo_003600.jpg,0,Standing_Pole,0.693,0,593,142,695,298,1,-8.8,0.0,Safe,no factor above threshold
+5-CRaymundo_005400.jpg,0,Standing_Pole,0.587,0,508,162,623,462,1,-5.98,0.0,Safe,no factor above threshold
+5-CRaymundo_006840.jpg,0,Standing_Pole,0.466,0,640,268,689,357,0,,0.0,Safe,"no outline, tilt not measured"
+5-CRaymundo_009000.jpg,0,Standing_Pole,0.525,0,672,272,774,449,0,,0.0,Safe,"no outline, tilt not measured"
+5-CRaymundo_011880.jpg,0,Standing_Pole,0.362,0,549,272,619,399,0,,0.0,Safe,"no outline, tilt not measured"
+5-CRaymundo_012060.jpg,0,Standing_Pole,0.557,0,598,250,671,415,1,-7.4,0.0,Safe,no factor above threshold
+5-CRaymundo_012960.jpg,0,Standing_Pole,0.288,1,86,3,358,494,0,,0.0,Safe,"no outline, tilt not measured"
+5-CRaymundo_017820.jpg,0,Standing_Pole,0.469,0,311,195,452,504,1,8.91,0.0,Safe,no factor above threshold
+5-CRaymundo_022500.jpg,0,Standing_Pole,0.479,0,362,255,449,454,0,,0.0,Safe,"no outline, tilt not measured"
+6-Eastbank_Road_000540.jpg,0,Standing_Pole,0.357,0,422,213,479,391,1,-2.89,0.0,Safe,no factor above threshold
+6-Eastbank_Road_001260.jpg,0,Standing_Pole,0.779,0,761,20,878,356,1,1.94,0.0,Safe,no factor above threshold
+6-Eastbank_Road_003060.jpg,0,Standing_Pole,0.597,0,726,213,814,439,1,-2.77,0.0,Safe,no factor above threshold
+6-Eastbank_Road_006660.jpg,0,Standing_Pole,0.693,0,594,253,664,503,1,0.83,0.0,Safe,no factor above threshold

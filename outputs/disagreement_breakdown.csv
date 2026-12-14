@@ -1,0 +1,25 @@
+item_id,source_file,pole_idx,rule_tier,seed,A,B,tilt_deg,wire_load,reasons
+0,8-Sagad_006480.jpg,0,Critical,0,Safe,Safe,-39.97,0.0,tilt 40.0 deg >= 10
+2,8-Sagad_015480.jpg,0,Moderate,0,Safe,Safe,-7.18,0.0,tilt 7.2 deg >= 5
+3,5_5-Rainforest_003060.jpg,1,Critical,0,Moderate,Safe,,0.59,"wire load 59% >= 35%; no outline, tilt not measured"
+5,5_5-Rainforest_003060.jpg,0,Critical,0,Safe,Safe,10.89,0.0,tilt 10.9 deg >= 10
+6,8-Sagad_014400.jpg,1,Moderate,0,Safe,Safe,-6.57,0.0,tilt 6.6 deg >= 5
+7,8-Sagad_008640.jpg,0,Safe,0,Moderate,Moderate,-0.7,0.0,no factor above threshold
+8,8-Sagad_007380.jpg,0,Critical,0,Moderate,Safe,-10.6,0.0,tilt 10.6 deg >= 10
+9,8-Sagad_009900.jpg,0,Critical,0,Moderate,Moderate,-33.59,0.0,tilt 33.6 deg >= 10
+13,8-Sagad_007740.jpg,0,Moderate,0,Safe,Safe,-7.02,0.295,tilt 7.0 deg >= 5; wire load 30% >= 15%
+15,8-Sagad_018000.jpg,3,Moderate,0,Safe,Safe,9.82,0.0,tilt 9.8 deg >= 5
+16,8-Sagad_012420.jpg,0,Moderate,0,Safe,Safe,-5.04,0.0,tilt 5.0 deg >= 5
+17,8-Sagad_010440.jpg,0,Moderate,0,Safe,Safe,-7.99,0.225,tilt 8.0 deg >= 5; wire load 22% >= 15%
+20,8-Sagad_016380.jpg,0,Moderate,0,Safe,Safe,-6.45,0.0,tilt 6.5 deg >= 5
+22,8-Sagad_018000.jpg,1,Critical,0,Safe,Safe,72.19,0.0,tilt 72.2 deg >= 10
+24,8-Sagad_016020.jpg,0,Moderate,0,Safe,Safe,7.65,0.0,tilt 7.7 deg >= 5
+27,1286034851813098.jpg,0,Moderate,0,Safe,Safe,5.89,0.0,tilt 5.9 deg >= 5
+31,8-Sagad_005400.jpg,0,Moderate,0,Safe,Safe,-5.19,0.0,tilt 5.2 deg >= 5
+37,8-Sagad_018000.jpg,0,Safe,0,Moderate,Moderate,,0.0,"no outline, tilt not measured"
+38,8-Sagad_003420.jpg,0,Critical,0,Moderate,Moderate,-15.47,0.0,tilt 15.5 deg >= 10
+39,8-Sagad_003060.jpg,1,Critical,0,Safe,Safe,-22.41,0.18,tilt 22.4 deg >= 10; wire load 18% >= 15%
+41,8-Sagad_016740.jpg,0,Moderate,0,Safe,Safe,-5.44,0.0,tilt 5.4 deg >= 5
+45,8-Sagad_011880.jpg,0,Moderate,0,Safe,Safe,-6.51,0.0,tilt 6.5 deg >= 5
+46,8-Sagad_017280.jpg,1,Critical,0,Safe,Safe,49.0,0.0,tilt 49.0 deg >= 10
+49,8-Sagad_013140.jpg,0,Moderate,0,Safe,Safe,-9.37,0.0,tilt 9.4 deg >= 5
